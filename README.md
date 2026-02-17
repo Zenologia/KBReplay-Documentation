@@ -1,6 +1,8 @@
 # 🎥 KBReplay
 *Developed by Zenologia - commissioned by linnwyn from* [DevRoom](https://discord.gg/M5b6JWcceP)
 
+**Note: This is only public documenation.  The code is private.**
+
 KBReplay listens for Grim flag detections and automatically records the flagged player's session using AdvancedReplay (API integration or command fallback). It persists replay metadata to a database (SQLite or MySQL), publishes start/finish events over Redis for cross-server systems, and provides an in-game GUI and command suite for viewing, playback, and managing replays.  
 Built to be lightweight, reliable, and easy to integrate with moderation/anti-cheat workflows.
 
